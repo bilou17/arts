@@ -63,7 +63,7 @@ def send_welcome(message):
     markup.add(btn_open)
     bot.send_message(
         message.chat.id,
-        "اضغط على الزر لفتح صفحة الـ HTML داخل التليغرام:",
+        "اضغط على الزر لفتح صفحة التحدي:",
         reply_markup=markup,
     )
 
